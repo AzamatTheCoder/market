@@ -1,0 +1,19 @@
+/* Sidebarni to‘liq ekran balandligida ko‘rsatish va scrollni yo‘q qilish */
+#sidenav-main {
+    height: 96%;          /* to‘liq viewport balandligi */
+    overflow-y: hidden;       /* scrollni o‘chiradi */
+background: linear-gradient(180deg, #ff7f50, #8b0000);
+
+}
+
+/* Ichidagi collapse qismi ham scrollsiz bo‘lsin */
+#sidenav-main .collapse {
+    height: 100%;
+    overflow: hidden;
+}
+
+.sidenav-header {
+     /* to‘liq viewport balandligi */
+    overflow-y: hidden;      /* scrollni o‘chiradi */
+}
+
